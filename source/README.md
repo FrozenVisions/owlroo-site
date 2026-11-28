@@ -11,6 +11,6 @@
 - hello@owlroo.com doesn't exist yet. The domain isn't bought and no mailbox is set up.
 - Testimonials are clearly marked example slots. Replace them with real reviews only.
 - The 30-day money-back on setup and the "live in 7 days" promise need Chris to confirm he's happy to commit to them.
-- Strikethrough "standard" setup prices (£497/£797/£1,497) only stay honest if those really are the prices after the founding spots go.
+- Founding offer is the first 3 places on Starter: £97 setup and £29 a month. Growth is £497 setup and £97 a month. Pro is £997 setup and £197 a month. No struck-through prices.
 - VAT wording, privacy policy, terms, and company/ICO details are needed before taking money.
 - AI phone answering is listed as a quote-only add-on, because minutes cost money.
