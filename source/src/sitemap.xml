@@ -4,4 +4,12 @@
     <loc>https://{{DOMAIN}}/</loc>
     <lastmod>2026-11-19</lastmod>
   </url>
+  <url>
+    <loc>https://{{DOMAIN}}/privacy.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
+  <url>
+    <loc>https://{{DOMAIN}}/terms.html</loc>
+    <lastmod>2026-11-19</lastmod>
+  </url>
 </urlset>
