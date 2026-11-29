@@ -46,5 +46,7 @@ Free 20-minute AI audit, no obligation. {{BRAND}} replies within one working day
 - [Pricing](https://{{DOMAIN}}/#pricing): Starter, Growth and Pro
 - [FAQ](https://{{DOMAIN}}/#faq): buyer questions answered on the page
 - [Free AI audit](https://{{DOMAIN}}/#audit): request a 20-minute audit
+- [Missed-call calculator](https://{{DOMAIN}}/#calculator): an estimate from figures the visitor types, not a promise of extra work or income
+- [Missed-call text templates](https://{{DOMAIN}}/missed-call-text-templates/): ten copy-paste text-back templates for trades
 - [Privacy policy](https://{{DOMAIN}}/privacy.html)
 - [Terms](https://{{DOMAIN}}/terms.html)

@@ -303,7 +303,7 @@
       <picture><source srcset="assets/owlroo-wordmark.webp" type="image/webp"><img class="word" src="assets/owlroo-wordmark.png" alt="Owlroo" width="74" height="30" decoding="async"></picture>
     </a>
     <nav class="main" aria-label="Main">
-      <a href="#build">What we build</a><a href="#how">How it works</a><a href="#compare">Compare</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+      <a href="#build">What we build</a><a href="#how">How it works</a><a href="#compare">Compare</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="missed-call-text-templates/">Text templates</a>
     </nav>
     <a class="hdr-tel" href="tel:+447520664498" aria-label="Call or text 07520 664498">07520 664498</a>
     <a class="btn sm" href="#audit">Free AI audit</a>
@@ -336,8 +336,8 @@
         <div class="chat">
           <div class="msg in">Hi, my boiler's making a banging noise. Could someone come out this week?<span class="t">21:47</span></div>
           <div class="msg out">Sorry to hear that! I can book an engineer for you. I've got Thursday 9am or Friday 1pm. Which suits?<span class="t">21:47</span></div>
-          <div class="msg in">Thursday 9 please. It's 12 Elm Road, LS6<span class="t">21:48</span></div>
-          <div class="msg out">Booked ✅ Thursday 9am at 12 Elm Road. You'll get a reminder the day before. Anything else I can help with?<span class="t">21:48</span></div>
+          <div class="msg in">Thursday 9 please. It's in Mansfield, Notts<span class="t">21:48</span></div>
+          <div class="msg out">Booked ✅ Thursday 9am in Mansfield, Notts. You'll get a reminder the day before. Anything else I can help with?<span class="t">21:48</span></div>
           <div class="msg sys">New booking added to the diary · owner notified</div>
         </div>
       </div>
@@ -394,6 +394,7 @@
       <div>
         <h2>Answer every enquiry in seconds</h2>
         <p class="lead">Most people contact two or three businesses and go with whoever replies first. Now that's you, every time.</p>
+        <p><a href="#calculator">Estimate what missed calls might be costing</a>, using your own figures.</p>
         <ul class="feat">
           <li><span class="fi"><svg><use href="#i-bolt"/></svg></span><div><h3>Instant replies, any hour</h3><p>Evenings, weekends and bank holidays covered, with no overtime.</p></div></li>
           <li><span class="fi"><svg><use href="#i-phone"/></svg></span><div><h3>No more voicemail black hole</h3><p>Every missed call gets a text back within a minute.</p></div></li>
@@ -439,6 +440,43 @@
     </div>
 
     <div class="cta-block"><a class="btn" href="#audit">Get my free AI audit</a><div class="cta-note"><svg><use href="#i-check"/></svg>30-day setup-fee refund promise</div></div>
+  </div>
+</section>
+
+<!-- MISSED-CALL COST CALCULATOR -->
+<section id="calculator">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Your figures</span>
+      <h2>What might missed calls be costing?</h2>
+      <p class="lead narrow">The boxes start with example figures (5 missed calls a week, 30%, £150) so you can see the sum. Change them to your own. They are not typical amounts or industry averages.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="calcCalls">Missed calls per week</label>
+          <input id="calcCalls" type="number" min="0" step="any" inputmode="decimal" value="5" autocomplete="off">
+          <span class="hint">Starting figure. Change it.</span>
+        </div>
+        <div class="calc-field">
+          <label for="calcPct">Percentage that would have booked</label>
+          <input id="calcPct" type="number" min="0" max="100" step="any" inputmode="decimal" value="30" autocomplete="off">
+          <span class="hint">Starting figure, from 0 to 100. Change it.</span>
+        </div>
+        <div class="calc-field">
+          <label for="calcValue">Average job value (£)</label>
+          <input id="calcValue" type="number" min="0" step="any" inputmode="decimal" value="150" autocomplete="off">
+          <span class="hint">Starting figure in pounds. Change it.</span>
+        </div>
+      </div>
+      <p class="calc-formula"><strong>Monthly estimate</strong> = missed calls per week × (percentage ÷ 100) × average job value × (52 ÷ 12).</p>
+      <output class="calc-result" id="calcResult" for="calcCalls calcPct calcValue">Fill in all three figures to see an estimate.</output>
+      <p class="calc-working" id="calcWorking"></p>
+      <p class="calc-note">This is only an estimate, using the figures you typed. It is not a promise of extra work or income.</p>
+      <p class="calc-compare" id="calcCompare">Starter is £29 a month. If the average job value you type is £29 or more, one recovered job would cover that monthly fee. That is a comparison with your figures, not a guarantee.</p>
+      <div class="cta-block"><a class="btn" href="#audit">Get my free AI audit</a></div>
+      <p class="calc-more"><a href="missed-call-text-templates/">Copy a missed-call text template</a></p>
+    </div>
   </div>
 </section>
 
@@ -653,7 +691,7 @@
         <a class="logo foot-logo" href="#top"><picture><source srcset="assets/owlroo-logo.webp" type="image/webp"><img src="assets/owlroo-logo.png" alt="Owlroo" width="130" height="160" loading="lazy" decoding="async"></picture></a>
         <p class="tagline">Up all night, on the hop.</p><p>Done-for-you AI assistants for UK small businesses.</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="#build">What we build</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#audit">Free AI audit</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#build">What we build</a></li><li><a href="#calculator">Missed-call calculator</a></li><li><a href="missed-call-text-templates/">Text templates</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#audit">Free AI audit</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="tel:+447520664498">07520 664498</a> (call or text)</li><li><a href="mailto:hello@owlroo.com">hello@owlroo.com</a></li><li>Mansfield, United Kingdom</li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Owlroo. All rights reserved.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
