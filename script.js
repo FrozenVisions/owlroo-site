@@ -50,4 +50,50 @@
     new IntersectionObserver(function(e){heroVis=e[0].isIntersecting;upd()}).observe(hero);
     new IntersectionObserver(function(e){auditVis=e[0].isIntersecting;upd()}).observe(audit);
   }
+
+  // Missed-call cost calculator. Browser only. No network request.
+  var calcCalls=document.getElementById('calcCalls');
+  var calcPct=document.getElementById('calcPct');
+  var calcValue=document.getElementById('calcValue');
+  var calcResult=document.getElementById('calcResult');
+  var calcWorking=document.getElementById('calcWorking');
+  var calcCompare=document.getElementById('calcCompare');
+  if(calcCalls&&calcPct&&calcValue&&calcResult){
+    var compareFallback='Starter is £29 a month. If the average job value you type is £29 or more, one recovered job would cover that monthly fee. That is a comparison with your figures, not a guarantee.';
+    function money(n){
+      var rounded=Math.round(n*100)/100;
+      var digits=Math.abs(rounded-Math.round(rounded))<1e-9?0:2;
+      return '£'+rounded.toLocaleString('en-GB',{minimumFractionDigits:digits,maximumFractionDigits:2});
+    }
+    function readCalc(el,max){
+      var raw=(el.value||'').trim();
+      if(raw==='')return null;
+      var n=Number(raw);
+      if(!isFinite(n)||n<0)return null;
+      if(max!=null&&n>max)return null;
+      return n;
+    }
+    function updateCalc(){
+      var calls=readCalc(calcCalls,null);
+      var pct=readCalc(calcPct,100);
+      var value=readCalc(calcValue,null);
+      if(calls===null||pct===null||value===null){
+        calcResult.textContent='Fill in all three figures to see an estimate.';
+        if(calcWorking)calcWorking.textContent='';
+        if(calcCompare)calcCompare.textContent=compareFallback;
+        return;
+      }
+      var monthly=calls*(pct/100)*value*(52/12);
+      var rounded=Math.round(monthly);
+      calcResult.textContent='About £'+rounded.toLocaleString('en-GB')+' a month.';
+      if(calcWorking)calcWorking.textContent='Working: '+calls+' × ('+pct+' ÷ 100) × '+money(value)+' × (52 ÷ 12) = £'+rounded.toLocaleString('en-GB')+'.';
+      if(calcCompare){
+        calcCompare.textContent=value>=29
+          ?'Starter is £29 a month. On the job value you typed ('+money(value)+'), one recovered job would cover that monthly fee. This compares your figures only. It is not a guarantee.'
+          :compareFallback;
+      }
+    }
+    [calcCalls,calcPct,calcValue].forEach(function(el){el.addEventListener('input',updateCalc)});
+    updateCalc();
+  }
 })();
