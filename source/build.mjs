@@ -4,7 +4,7 @@ import fs from "node:fs"; import path from "node:path";
 const brand = JSON.parse(fs.readFileSync("brand.json", "utf8"));
 const src = "src", out = "dist";
 fs.rmSync(out, { recursive: true, force: true });
-const textExt = new Set([".html", ".css", ".js", ".svg", ".txt", ".xml", ".json", ".webmanifest"]);
+const textExt = new Set([".html", ".css", ".js", ".mjs", ".svg", ".txt", ".xml", ".json", ".webmanifest"]);
 (function walk(dir) {
   for (const f of fs.readdirSync(dir)) {
     const p = path.join(dir, f), o = path.join(out, path.relative(src, p));

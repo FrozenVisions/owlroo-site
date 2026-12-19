@@ -28,7 +28,8 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/owl-mark.webp">
+<link rel="preload" as="image" href="assets/owl-mark.webp" imagesrcset="assets/owl-mark.webp 112w, assets/owl-mark-168.webp 168w" imagesizes="56px">
+<link rel="alternate" type="application/rss+xml" href="https://owlroo.com/rss.xml" title="Owlroo RSS">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Instrument+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
@@ -39,15 +40,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "LocalBusiness"],
       "@id": "https://owlroo.com/#organization",
       "name": "Owlroo",
       "url": "https://owlroo.com/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://owlroo.com/assets/owlroo-logo.png",
-        "width": 391,
-        "height": 480
+        "width": 260,
+        "height": 320
       },
       "image": "https://owlroo.com/assets/og-image.jpg",
       "email": "hello@owlroo.com",
@@ -59,7 +60,8 @@
       "areaServed": {
         "@type": "Country",
         "name": "United Kingdom"
-      }
+      },
+      "priceRange": "£29-£197"
     },
     {
       "@type": "WebSite",
@@ -69,6 +71,18 @@
       "description": "Done-for-you AI assistants for UK small businesses.",
       "inLanguage": "en-GB",
       "publisher": { "@id": "https://owlroo.com/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://owlroo.com/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://owlroo.com/"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -154,7 +168,7 @@
           "name": "How does the setup-fee refund work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Use your assistant for 30 days after it goes live. If you are not happy, tell us within those 30 days and we will refund your setup fee. Monthly fees already used are not refunded."
+            "text": "Use your assistant for 30 days after it goes live. If you're not happy, tell us within those 30 days and we'll refund your setup fee. Monthly fees already used aren't refunded. See our terms."
           }
         }
       ]
@@ -269,6 +283,7 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#top">Skip to content</a>
 <!-- Icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
@@ -299,8 +314,8 @@
 <header class="site">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Owlroo home">
-      <picture><source srcset="assets/owl-mark.webp" type="image/webp"><img class="mark" src="assets/owl-mark.png" alt="" width="56" height="48" decoding="async" fetchpriority="high"></picture>
-      <picture><source srcset="assets/owlroo-wordmark.webp" type="image/webp"><img class="word" src="assets/owlroo-wordmark.png" alt="Owlroo" width="74" height="30" decoding="async"></picture>
+      <picture><source type="image/webp" srcset="assets/owl-mark.webp 112w, assets/owl-mark-168.webp 168w" sizes="56px"><img class="mark" src="assets/owl-mark.png" srcset="assets/owl-mark.png 112w, assets/owl-mark-168.png 168w" sizes="56px" alt="" width="56" height="48" decoding="async" fetchpriority="high"></picture>
+      <picture><source type="image/webp" srcset="assets/owlroo-wordmark.webp 148w, assets/owlroo-wordmark-222.webp 222w" sizes="74px"><img class="word" src="assets/owlroo-wordmark.png" srcset="assets/owlroo-wordmark.png 148w, assets/owlroo-wordmark-222.png 222w" sizes="74px" alt="Owlroo" width="74" height="30" decoding="async"></picture>
     </a>
     <nav class="main" aria-label="Main">
       <a href="#build">What we build</a><a href="#how">How it works</a><a href="#compare">Compare</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="missed-call-text-templates/">Text templates</a>
@@ -317,7 +332,7 @@
     <div>
       <div class="stars-line"><span class="founding-pill"><i>New</i> Founding offer: 3 places, £97 setup and £29 a month</span></div>
       <h1>Never miss another enquiry. <em>Even when you're flat out.</em></h1>
-      <p class="tagline hero-tag"><picture><source srcset="assets/owl-mark.webp" type="image/webp"><img src="assets/owl-mark.png" alt="" width="33" height="28" decoding="async"></picture>Up all night, on the hop.</p>
+      <p class="tagline hero-tag"><picture><source type="image/webp" srcset="assets/owl-mark.webp 112w, assets/owl-mark-168.webp 168w" sizes="33px"><img src="assets/owl-mark.png" srcset="assets/owl-mark.png 112w, assets/owl-mark-168.png 168w" sizes="33px" alt="" width="33" height="28" decoding="async"></picture>Up all night, on the hop.</p>
       <p class="what" id="what"><strong>What is Owlroo?</strong> Owlroo builds and runs done-for-you AI assistants for UK small businesses. The assistant answers enquiries, texts back missed calls, books appointments and asks happy customers for a Google review. Owlroo trains it on the business and looks after it. We usually have businesses live within a week, there is no contract, and if you're not happy within 30 days of going live we refund the setup fee.</p>
       <p class="sub">An AI assistant that answers, books and follows up for you, day and night.</p>
       <p class="lead">We build it, train it on your business and look after it. You get the bookings, not the admin. The first 3 founding places are £97 to set up and £29 a month, kept for as long as you stay.</p>
@@ -518,13 +533,13 @@
       <table class="compare">
         <thead><tr><th scope="col"><span class="sr">Feature</span></th><th scope="col" class="us">Owlroo</th><th scope="col">Hiring a receptionist</th><th scope="col">DIY chatbot tools</th></tr></thead>
         <tbody>
-          <tr><td>Answers 24/7, weekends too</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Replies in under a minute</td><td class="us"><span class="yes">✓</span></td><td><span class="meh">Sometimes</span></td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Website, WhatsApp &amp; Instagram in one place</td><td class="us"><span class="yes">✓</span></td><td><span class="meh">Sometimes</span></td><td><span class="meh">Extra apps</span></td></tr>
-          <tr><td>Books into your diary</td><td class="us"><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="meh">If you set it up</span></td></tr>
-          <tr><td>Missed-call text-back &amp; review requests</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="no">✕</span></td></tr>
-          <tr><td>Set up and looked after for you</td><td class="us"><span class="yes">✓</span></td><td><span class="meh">You train them</span></td><td><span class="no">✕</span></td></tr>
-          <tr><td>No sick days or holiday cover</td><td class="us"><span class="yes">✓</span></td><td><span class="no">✕</span></td><td><span class="yes">✓</span></td></tr>
+          <tr><td>Answers 24/7, weekends too</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="no"><span class="sr">No</span><span aria-hidden="true">✕</span></span></td><td><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td></tr>
+          <tr><td>Replies in under a minute</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="meh">Sometimes</span></td><td><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td></tr>
+          <tr><td>Website, WhatsApp &amp; Instagram in one place</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="meh">Sometimes</span></td><td><span class="meh">Extra apps</span></td></tr>
+          <tr><td>Books into your diary</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="meh">If you set it up</span></td></tr>
+          <tr><td>Missed-call text-back &amp; review requests</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="no"><span class="sr">No</span><span aria-hidden="true">✕</span></span></td><td><span class="no"><span class="sr">No</span><span aria-hidden="true">✕</span></span></td></tr>
+          <tr><td>Set up and looked after for you</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="meh">You train them</span></td><td><span class="no"><span class="sr">No</span><span aria-hidden="true">✕</span></span></td></tr>
+          <tr><td>No sick days or holiday cover</td><td class="us"><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td><td><span class="no"><span class="sr">No</span><span aria-hidden="true">✕</span></span></td><td><span class="yes"><span class="sr">Yes</span><span aria-hidden="true">✓</span></span></td></tr>
           <tr><td>Typical monthly cost</td><td class="us">From £29</td><td>About £2,300*</td><td>£20–£200 + your time</td></tr>
         </tbody>
       </table>
@@ -641,22 +656,22 @@
     </div>
     <form class="audit-form" id="auditForm" novalidate>
       <div class="two">
-        <label>Your name<input name="name" required autocomplete="name"></label>
-        <label>Business name<input name="business" required autocomplete="organization"></label>
+        <label for="auditName">Your name<input id="auditName" name="name" required autocomplete="name"></label>
+        <label for="auditBusiness">Business name<input id="auditBusiness" name="business" required autocomplete="organization"></label>
       </div>
       <div class="two">
-        <label>Email<input type="email" name="email" required autocomplete="email"></label>
-        <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+        <label for="auditEmail">Email<input id="auditEmail" type="email" name="email" required autocomplete="email"></label>
+        <label for="auditPhone">Phone (optional)<input id="auditPhone" type="tel" name="phone" autocomplete="tel"></label>
       </div>
-      <label>What kind of business?
-        <select name="type"><option>Trades (plumber, electrician, builder…)</option><option>Hair, beauty or salon</option><option>Health, clinic or dental</option><option>Fitness or personal training</option><option>Restaurant, café or takeaway</option><option>Shop or e-commerce</option><option>Professional services</option><option>Something else</option></select>
+      <label for="auditType">What kind of business?
+        <select id="auditType" name="type"><option>Trades (plumber, electrician, builder…)</option><option>Hair, beauty or salon</option><option>Health, clinic or dental</option><option>Fitness or personal training</option><option>Restaurant, café or takeaway</option><option>Shop or e-commerce</option><option>Professional services</option><option>Something else</option></select>
       </label>
-      <label>Interested in
+      <label for="planSelect">Interested in
         <select name="plan" id="planSelect"><option>Not sure yet, tell me what you'd suggest</option><option>Starter</option><option>Growth</option><option>Pro</option></select>
       </label>
-      <label>What's eating most of your time right now?<textarea name="msg" rows="3" placeholder="e.g. I miss calls on jobs and spend my evenings answering WhatsApps"></textarea></label>
+      <label for="auditMsg">What's eating most of your time right now?<textarea id="auditMsg" name="msg" rows="3" placeholder="e.g. I miss calls on jobs and spend my evenings answering WhatsApps"></textarea></label>
       <button class="btn block" type="submit">Send me my free audit</button>
-      <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <label class="hp-field" for="auditHoney">Leave this field empty<input id="auditHoney" type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
       <div class="form-ok" id="formOk" role="status">Thanks! Your audit request is in. We'll be in touch within one working day. If you don't hear from us, call or text <a href="tel:+447520664498">07520 664498</a>.</div>
       <p class="form-note">We only use your details to reply to you. No spam, ever. See our <a href="privacy.html">privacy policy</a>.</p>
     </form>
@@ -688,11 +703,11 @@
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="logo foot-logo" href="#top"><picture><source srcset="assets/owlroo-logo.webp" type="image/webp"><img src="assets/owlroo-logo.png" alt="Owlroo" width="130" height="160" loading="lazy" decoding="async"></picture></a>
+        <a class="logo foot-logo" href="#top"><picture><source type="image/webp" srcset="assets/owlroo-logo.webp 260w, assets/owlroo-logo-390.webp 390w" sizes="130px"><img src="assets/owlroo-logo.png" alt="Owlroo" width="130" height="160" loading="lazy" decoding="async"></picture></a>
         <p class="tagline">Up all night, on the hop.</p><p>Done-for-you AI assistants for UK small businesses.</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="#build">What we build</a></li><li><a href="#calculator">Missed-call calculator</a></li><li><a href="missed-call-text-templates/">Text templates</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#audit">Free AI audit</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a href="tel:+447520664498">07520 664498</a> (call or text)</li><li><a href="mailto:hello@owlroo.com">hello@owlroo.com</a></li><li>Mansfield, United Kingdom</li></ul></div>
+      <div><h2>Explore</h2><ul><li><a href="#build">What we build</a></li><li><a href="#calculator">Missed-call calculator</a></li><li><a href="missed-call-text-templates/">Text templates</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#audit">Free AI audit</a></li></ul></div>
+      <div><h2>Contact</h2><ul><li><a href="tel:+447520664498">07520 664498</a> (call or text)</li><li><a href="mailto:hello@owlroo.com">hello@owlroo.com</a></li><li>Mansfield, United Kingdom</li></ul></div>
     </div>
     <div class="legal"><span>© 2026 Owlroo. All rights reserved.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
   </div>
