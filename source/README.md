@@ -2,6 +2,7 @@
 
 - Change the brand in ONE place: `brand.json` (BRAND, DOMAIN, EMAIL, TAGLINE, YEAR). The logo is image-based (src/assets/owl-mark, owlroo-wordmark, owlroo-logo, favicons), cut out of /workspace/100day/brand/owlroo-logo.jpg. A rename means regenerating those images.
 - Build: `node build.mjs` turns `src/` into `dist/` (all `{{TOKENS}}` get replaced).
+- IndexNow: after publishing URL changes, run `node indexnow-ping.mjs` (or pass the changed URLs). The key file is `src/<key>.txt` and is published at the site root.
 - Deploy dist/ to Cloudflare: `cd ../cf && npx wrangler deploy` (worker name: owlroo) (wrangler.jsonc points at ../site/dist).
 - Deploy dist/ to Vercel (once the CLI is logged in): `cd dist && vercel deploy --prod --name owlroo`
 - Screenshots: `python3 shoot.py <url>` writes files to shots/

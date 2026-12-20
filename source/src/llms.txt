@@ -50,3 +50,4 @@ Free 20-minute AI audit, no obligation. {{BRAND}} replies within one working day
 - [Missed-call text templates](https://{{DOMAIN}}/missed-call-text-templates/): ten copy-paste text-back templates for trades
 - [Privacy policy](https://{{DOMAIN}}/privacy.html)
 - [Terms](https://{{DOMAIN}}/terms.html)
+- [RSS](https://{{DOMAIN}}/rss.xml)

@@ -50,3 +50,4 @@ Free 20-minute AI audit, no obligation. Owlroo replies within one working day wi
 - [Missed-call text templates](https://owlroo.com/missed-call-text-templates/): ten copy-paste text-back templates for trades
 - [Privacy policy](https://owlroo.com/privacy.html)
 - [Terms](https://owlroo.com/terms.html)
+- [RSS](https://owlroo.com/rss.xml)
